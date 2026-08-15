@@ -4,7 +4,7 @@
   <a href="https://github.com/xxxxxxxxxx8/get_next_line">
     <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/get_next_linem.png" alt="Get Next Line Logo" width="150" height="150">
   </a>
-
+ 
   <!-- Project Name -->
   <h1>📄 Get Next Line</h1>
 
